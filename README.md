@@ -19,4 +19,4 @@ Freight operations cannot afford broken client communications. I structurally ha
 **Dubai, United Arab Emirates** (The global crossroads of air cargo operations).
 
 ### 📫 Let's Connect
-- **LinkedIn**: [www.linkedin.com/in/sk-aerodev-b719b640a]
+- **LinkedIn**: [www.linkedin.com/in/s-k-b719b640a]
